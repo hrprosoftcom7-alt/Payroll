@@ -1,0 +1,5 @@
+{
+  "name": "HR Daily Wage & Attendance System",
+  "description": "A professional tool for HR to calculate daily wages, attendance, late minutes, and OT hours from Excel imports.",
+  "requestFramePermissions": []
+}
